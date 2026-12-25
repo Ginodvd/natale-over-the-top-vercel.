@@ -1,0 +1,1 @@
+{"name": "natale-admin", "private": true, "type": "module", "dependencies": {"@upstash/redis": "^10.0.0"}}
